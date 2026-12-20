@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+holidays==0.110
+Pillow==13.0.0
+numpy==2.5.5
+h5py==3.16.0
+pyogrio==0.13.0
+scipy==1.18.1
+tifffile==2026.11.26
